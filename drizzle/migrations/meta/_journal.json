@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1770997338374,
+      "tag": "0000_cynical_chronomancer",
+      "breakpoints": true
+    }
+  ]
+}
